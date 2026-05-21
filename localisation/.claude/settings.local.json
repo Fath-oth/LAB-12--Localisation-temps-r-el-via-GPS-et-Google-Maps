@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" -X POST http://localhost/localisation/save_location.php)",
+      "Bash(curl -s -X POST http://localhost/localisation/save_location.php -d \"latitude=31.622522&longitude=-7.989825&date_heure=2026-05-21+10:00:00&identifiant_appareil=test123\")",
+      "Bash(curl -s http://localhost/localisation/showPositions.php)"
+    ]
+  }
+}
